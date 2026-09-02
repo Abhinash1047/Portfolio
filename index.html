@@ -358,327 +358,309 @@
       </div>
     </section>
 
-    <!-- Selected Projects Section -->
+    <!-- Selected Projects Section with Dynamic Button Filter Tabs -->
     <section class="section" id="projects">
       <div class="container">
 
         <div class="section-header">
           <span class="section-subtitle">Portfolio Showcase</span>
           <h2 class="section-title">Selected Projects</h2>
-          <p class="section-desc">Enterprise backends, distributed services, and microservices architectures built with Java and Spring Boot.</p>
+          <p class="section-desc">Click the category buttons below to view projects side by side.</p>
           <div class="section-divider"></div>
         </div>
 
-        <!-- Section 1: Enterprise & Banking Backends -->
-        <div class="project-section-group">
-          <div class="group-header">
-            <div class="group-icon"><i class="fa-solid fa-building-columns"></i></div>
-            <h3 class="group-title">Enterprise & Banking Backends</h3>
-            <span class="group-count">4 Projects</span>
-          </div>
-
-          <div class="projects-grid">
-
-            <!-- Project 1: Bank Account & Fund Transfer Management System -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-vault"></i> Banking & Finance
-                </div>
-                <a href="https://github.com/Abhinash1047/Spring-Boot-Bank-Project-26" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
-
-              <h4 class="project-title">Bank Account & Fund Transfer Management System</h4>
-              
-              <p class="project-description">
-                Designed a Spring Boot backend for bank account management and fund transfers, persisting data through Spring Data JPA with a hand-written schema to enforce constraints Hibernate cannot generate on its own.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-shield-halved"></i> Implemented concurrency-safe fund transfers using pessimistic database locking wrapped in atomic transactions.</div>
-                <div class="feature-item"><i class="fa-solid fa-wallet"></i> Covered core transfer, deposit, and withdrawal logic; opened savings/current accounts with full transaction statements.</div>
-                <div class="feature-item"><i class="fa-solid fa-file-code"></i> Documented setup, architecture, and API usage in a project README to make the codebase easy to evaluate.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Spring Data JPA</span>
-                <span class="tag">Atomic Transactions</span>
-                <span class="tag">Pessimistic Locking</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Spring-Boot-Bank-Project-26" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
-            </div>
-
-            <!-- Project 2: Enterprise Employee Management System -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-users"></i> HR & Operations
-                </div>
-                <a href="https://github.com/Abhinash1047/Employee-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
-
-              <h4 class="project-title">Enterprise Employee Management System</h4>
-              
-              <p class="project-description">
-                Complete organizational management application providing seamless CRUD workflows, department assignments, and salary hierarchy management. Built strictly adhering to the <strong>Controller-Service-Repository</strong> layered architecture.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-filter"></i> Dynamic employee filtering, search, and pagination.</div>
-                <div class="feature-item"><i class="fa-solid fa-layer-group"></i> Layered MVC architecture with decoupled business services.</div>
-                <div class="feature-item"><i class="fa-solid fa-pen-ruler"></i> Form validation and global exception handling.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Spring MVC</span>
-                <span class="tag">Hibernate JPA</span>
-                <span class="tag">Oracle (SQL)</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Employee-Management-System" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
-            </div>
-
-            <!-- Project 3: Hospital Management System -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-hospital"></i> Healthcare System
-                </div>
-                <a href="https://github.com/Abhinash1047/Hospital-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
-
-              <h4 class="project-title">Hospital & Healthcare Management System</h4>
-              
-              <p class="project-description">
-                Enterprise healthcare backend managing patient admissions, doctor allocations, appointment bookings, and diagnosis records. Designed using modular <strong>Spring Data JPA</strong> entities with relational mappings and structured RESTful endpoints.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-user-doctor"></i> Doctor scheduling & patient appointment registry.</div>
-                <div class="feature-item"><i class="fa-solid fa-file-medical"></i> Medical history tracking & billing record generation.</div>
-                <div class="feature-item"><i class="fa-solid fa-database"></i> Relational database persistence with clean schema design.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Spring Data JPA</span>
-                <span class="tag">Oracle (SQL)</span>
-                <span class="tag">RESTful API</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Hospital-Management-System" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
-            </div>
-
-            <!-- Project 4: Product & Inventory Management System -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-boxes-stacked"></i> Inventory & Commerce
-                </div>
-                <a href="https://github.com/Abhinash1047/Product-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
-
-              <h4 class="project-title">Product & Inventory Management System</h4>
-              
-              <p class="project-description">
-                Inventory catalog backend designed for real-time stock monitoring, SKU tracking, category management, and pricing calculations. Exposes validated REST endpoints and provides automated low-stock warnings.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-barcode"></i> SKU-level product classification and stock replenishment.</div>
-                <div class="feature-item"><i class="fa-solid fa-magnifying-glass"></i> Fast indexed queries for high-volume product catalogs.</div>
-                <div class="feature-item"><i class="fa-solid fa-arrow-right-arrow-left"></i> RESTful endpoints tested and verified via Postman.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Spring Data JPA</span>
-                <span class="tag">Oracle (SQL)</span>
-                <span class="tag">REST API</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Product-Management-System" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
-            </div>
-
-          </div>
+        <!-- Filter Buttons (Click to view side by side) -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">
+            <i class="fa-solid fa-border-all"></i> All Projects (7)
+          </button>
+          <button class="filter-btn" data-filter="microservices">
+            <i class="fa-solid fa-cloud"></i> Microservices & Cloud (2)
+          </button>
+          <button class="filter-btn" data-filter="enterprise">
+            <i class="fa-solid fa-building-columns"></i> Enterprise Backends (4)
+          </button>
+          <button class="filter-btn" data-filter="messaging">
+            <i class="fa-solid fa-bolt"></i> Distributed & Kafka (1)
+          </button>
         </div>
 
-        <!-- Section 2: Microservices & Cloud Infrastructure -->
-        <div class="project-section-group">
-          <div class="group-header">
-            <div class="group-icon"><i class="fa-solid fa-cloud"></i></div>
-            <h3 class="group-title">Microservices & Cloud Infrastructure</h3>
-            <span class="group-count">2 Projects</span>
-          </div>
+        <!-- Dynamic Side-by-Side Projects Grid -->
+        <div class="projects-grid">
 
-          <div class="projects-grid">
-
-            <!-- Project 5: IPL Cricket Microservices Platform -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-cloud"></i> Spring Cloud Microservices
-                </div>
-                <a href="https://github.com/Abhinash1047/Spring-Boot-Microservices-Project-47" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
+          <!-- Project 1: Bank Account & Fund Transfer Management System -->
+          <div class="project-card" data-category="enterprise">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-vault"></i> Banking & Finance
               </div>
-
-              <h4 class="project-title">IPL Cricket Microservices Platform</h4>
-              
-              <p class="project-description">
-                Built a 6-service Spring Cloud system — Eureka service discovery, a centralized Config Server, an API Gateway, Spring Boot Admin, and two independently deployable Player and Team business services.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-network-wired"></i> Implemented synchronous inter-service communication between Player and Team services using OpenFeign declarative REST clients.</div>
-                <div class="feature-item"><i class="fa-solid fa-heart-pulse"></i> Added fault tolerance with Resilience4j circuit breakers to contain failures instead of cascading.</div>
-                <div class="feature-item"><i class="fa-solid fa-route"></i> Centralized routing and cross-cutting concerns for all business services behind a single Spring Cloud API Gateway.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Spring Cloud</span>
-                <span class="tag">Eureka</span>
-                <span class="tag">OpenFeign</span>
-                <span class="tag">Resilience4j</span>
-                <span class="tag">Oracle (SQL)</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Spring-Boot-Microservices-Project-47" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
+              <a href="https://github.com/Abhinash1047/Spring-Boot-Bank-Project-26" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
             </div>
 
-            <!-- Project 6: Spring Cloud Centralized Config Server -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-sliders"></i> Cloud Infrastructure
-                </div>
-                <a href="https://github.com/Abhinash1047/BootMS13-ConfigServer-MiniProject" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
+            <h4 class="project-title">Bank Account & Fund Transfer Management System</h4>
+            
+            <p class="project-description">
+              Designed a Spring Boot backend for bank account management and fund transfers, persisting data through Spring Data JPA with a hand-written schema to enforce constraints Hibernate cannot generate on its own.
+            </p>
 
-              <h4 class="project-title">Spring Cloud Centralized Config Server</h4>
-              
-              <p class="project-description">
-                Centralized, externalized configuration infrastructure for multi-environment microservices. Integrates with Git repositories to supply environment-specific configurations dynamically to client microservices with runtime refresh capabilities.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-code-branch"></i> Git-backed configuration profiles for dev, test & prod.</div>
-                <div class="feature-item"><i class="fa-solid fa-arrows-rotate"></i> Dynamic property refresh without service restarts.</div>
-                <div class="feature-item"><i class="fa-solid fa-shield-virus"></i> Encrypted configuration property storage support.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Spring Cloud Config</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Git Backend</span>
-                <span class="tag">Actuator</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/BootMS13-ConfigServer-MiniProject" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-shield-halved"></i> Implemented concurrency-safe fund transfers using pessimistic database locking wrapped in atomic transactions.</div>
+              <div class="feature-item"><i class="fa-solid fa-wallet"></i> Covered core transfer, deposit, and withdrawal logic; opened savings/current accounts with full transaction statements.</div>
+              <div class="feature-item"><i class="fa-solid fa-file-code"></i> Documented setup, architecture, and API usage in a project README to make the codebase easy to evaluate.</div>
             </div>
 
-          </div>
-        </div>
-
-        <!-- Section 3: Distributed & Event-Driven Systems -->
-        <div class="project-section-group">
-          <div class="group-header">
-            <div class="group-icon"><i class="fa-solid fa-bolt"></i></div>
-            <h3 class="group-title">Distributed & Event-Driven Systems</h3>
-            <span class="group-count">1 Project</span>
-          </div>
-
-          <div class="projects-grid">
-
-            <!-- Project 7: Spring Boot Apache Kafka Event-Driven Project -->
-            <div class="project-card">
-              <div class="project-card-top">
-                <div class="project-type-tag">
-                  <i class="fa-solid fa-bolt"></i> Event-Driven Messaging
-                </div>
-                <a href="https://github.com/Abhinash1047/Spring-ApacheKafka-Project" target="_blank" class="project-repo-badge" title="View Source on GitHub">
-                  <i class="fa-brands fa-github"></i>
-                  <span>Repository</span>
-                </a>
-              </div>
-
-              <h4 class="project-title">Spring Boot Apache Kafka Event-Driven System</h4>
-              
-              <p class="project-description">
-                Asynchronous distributed messaging pipeline powered by <strong>Apache Kafka</strong>. Implements custom Kafka Producer and Consumer services with JSON payload serialization/deserialization to facilitate loosely coupled, high-throughput microservices integration.
-              </p>
-
-              <div class="project-features">
-                <div class="feature-item"><i class="fa-solid fa-arrows-split-up-and-left"></i> Real-time pub-sub event streaming over Kafka topics.</div>
-                <div class="feature-item"><i class="fa-solid fa-code"></i> Custom JSON serializer & deserializer configurations.</div>
-                <div class="feature-item"><i class="fa-solid fa-gears"></i> Decoupled microservices architecture for non-blocking I/O.</div>
-              </div>
-
-              <div class="project-tech-stack">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Apache Kafka</span>
-                <span class="tag">REST API</span>
-                <span class="tag">Distributed Systems</span>
-              </div>
-
-              <div class="project-card-footer">
-                <a href="https://github.com/Abhinash1047/Spring-ApacheKafka-Project" target="_blank" class="btn btn-sm btn-primary">
-                  <i class="fa-brands fa-github"></i> Explore Code
-                </a>
-              </div>
+            <div class="project-tech-stack">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">Atomic Transactions</span>
+              <span class="tag">Pessimistic Locking</span>
             </div>
 
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Spring-Boot-Bank-Project-26" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
           </div>
+
+          <!-- Project 2: IPL Cricket Microservices Platform -->
+          <div class="project-card" data-category="microservices">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-cloud"></i> Spring Cloud Microservices
+              </div>
+              <a href="https://github.com/Abhinash1047/Spring-Boot-Microservices-Project-47" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">IPL Cricket Microservices Platform</h4>
+            
+            <p class="project-description">
+              Built a 6-service Spring Cloud system — Eureka service discovery, a centralized Config Server, an API Gateway, Spring Boot Admin, and two independently deployable Player and Team business services.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-network-wired"></i> Implemented synchronous inter-service communication between Player and Team services using OpenFeign declarative REST clients.</div>
+              <div class="feature-item"><i class="fa-solid fa-heart-pulse"></i> Added fault tolerance with Resilience4j circuit breakers to contain failures instead of cascading.</div>
+              <div class="feature-item"><i class="fa-solid fa-route"></i> Centralized routing and cross-cutting concerns for all business services behind a single Spring Cloud API Gateway.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Cloud</span>
+              <span class="tag">Eureka</span>
+              <span class="tag">OpenFeign</span>
+              <span class="tag">Resilience4j</span>
+              <span class="tag">Oracle (SQL)</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Spring-Boot-Microservices-Project-47" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3: Spring Boot Apache Kafka Event-Driven Project -->
+          <div class="project-card" data-category="messaging">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-bolt"></i> Event-Driven Messaging
+              </div>
+              <a href="https://github.com/Abhinash1047/Spring-ApacheKafka-Project" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">Spring Boot Apache Kafka Event-Driven System</h4>
+            
+            <p class="project-description">
+              Asynchronous distributed messaging pipeline powered by <strong>Apache Kafka</strong>. Implements custom Kafka Producer and Consumer services with JSON payload serialization/deserialization to facilitate loosely coupled, high-throughput microservices integration.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-arrows-split-up-and-left"></i> Real-time pub-sub event streaming over Kafka topics.</div>
+              <div class="feature-item"><i class="fa-solid fa-code"></i> Custom JSON serializer & deserializer configurations.</div>
+              <div class="feature-item"><i class="fa-solid fa-gears"></i> Decoupled microservices architecture for non-blocking I/O.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Apache Kafka</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Distributed Systems</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Spring-ApacheKafka-Project" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 4: Hospital Management System -->
+          <div class="project-card" data-category="enterprise">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-hospital"></i> Healthcare System
+              </div>
+              <a href="https://github.com/Abhinash1047/Hospital-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">Hospital & Healthcare Management System</h4>
+            
+            <p class="project-description">
+              Enterprise healthcare backend managing patient admissions, doctor allocations, appointment bookings, and diagnosis records. Designed using modular <strong>Spring Data JPA</strong> entities with relational mappings and structured RESTful endpoints.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-user-doctor"></i> Doctor scheduling & patient appointment registry.</div>
+              <div class="feature-item"><i class="fa-solid fa-file-medical"></i> Medical history tracking & billing record generation.</div>
+              <div class="feature-item"><i class="fa-solid fa-database"></i> Relational database persistence with clean schema design.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">Oracle (SQL)</span>
+              <span class="tag">RESTful API</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Hospital-Management-System" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 5: Enterprise Employee Management System -->
+          <div class="project-card" data-category="enterprise">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-users"></i> HR & Operations
+              </div>
+              <a href="https://github.com/Abhinash1047/Employee-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">Enterprise Employee Management System</h4>
+            
+            <p class="project-description">
+              Complete organizational management application providing seamless CRUD workflows, department assignments, and salary hierarchy management. Built strictly adhering to the <strong>Controller-Service-Repository</strong> layered architecture.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-filter"></i> Dynamic employee filtering, search, and pagination.</div>
+              <div class="feature-item"><i class="fa-solid fa-layer-group"></i> Layered MVC architecture with decoupled business services.</div>
+              <div class="feature-item"><i class="fa-solid fa-pen-ruler"></i> Form validation and global exception handling.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring MVC</span>
+              <span class="tag">Hibernate JPA</span>
+              <span class="tag">Oracle (SQL)</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Employee-Management-System" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 6: Product & Inventory Management System -->
+          <div class="project-card" data-category="enterprise">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-boxes-stacked"></i> Inventory & Commerce
+              </div>
+              <a href="https://github.com/Abhinash1047/Product-Management-System" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">Product & Inventory Management System</h4>
+            
+            <p class="project-description">
+              Inventory catalog backend designed for real-time stock monitoring, SKU tracking, category management, and pricing calculations. Exposes validated REST endpoints and provides automated low-stock warnings.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-barcode"></i> SKU-level product classification and stock replenishment.</div>
+              <div class="feature-item"><i class="fa-solid fa-magnifying-glass"></i> Fast indexed queries for high-volume product catalogs.</div>
+              <div class="feature-item"><i class="fa-solid fa-arrow-right-arrow-left"></i> RESTful endpoints tested and verified via Postman.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Data JPA</span>
+              <span class="tag">Oracle (SQL)</span>
+              <span class="tag">REST API</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/Product-Management-System" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 7: Spring Cloud Centralized Config Server -->
+          <div class="project-card" data-category="microservices">
+            <div class="project-card-top">
+              <div class="project-type-tag">
+                <i class="fa-solid fa-sliders"></i> Cloud Infrastructure
+              </div>
+              <a href="https://github.com/Abhinash1047/BootMS13-ConfigServer-MiniProject" target="_blank" class="project-repo-badge" title="View Source on GitHub">
+                <i class="fa-brands fa-github"></i>
+                <span>Repository</span>
+              </a>
+            </div>
+
+            <h4 class="project-title">Spring Cloud Centralized Config Server</h4>
+            
+            <p class="project-description">
+              Centralized, externalized configuration infrastructure for multi-environment microservices. Integrates with Git repositories to supply environment-specific configurations dynamically to client microservices with runtime refresh capabilities.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i class="fa-solid fa-code-branch"></i> Git-backed configuration profiles for dev, test & prod.</div>
+              <div class="feature-item"><i class="fa-solid fa-arrows-rotate"></i> Dynamic property refresh without service restarts.</div>
+              <div class="feature-item"><i class="fa-solid fa-shield-virus"></i> Encrypted configuration property storage support.</div>
+            </div>
+
+            <div class="project-tech-stack">
+              <span class="tag">Spring Cloud Config</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Git Backend</span>
+              <span class="tag">Actuator</span>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/Abhinash1047/BootMS13-ConfigServer-MiniProject" target="_blank" class="btn btn-sm btn-primary">
+                <i class="fa-brands fa-github"></i> Explore Code
+              </a>
+            </div>
+          </div>
+
         </div>
 
       </div>
