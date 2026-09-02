@@ -1475,3 +1475,58 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .hero-title {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .profile-card {
+    padding: 20px 14px;
+  }
+
+  .profile-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .contact-card-icon {
+    margin-bottom: 4px;
+  }
+
+  .contact-links-inline {
+    justify-content: center;
+  }
+
+  .copy-btn {
+    margin-top: 6px;
+  }
+
+  .resume-actions-group .btn {
+    width: 100%;
+  }
+}
